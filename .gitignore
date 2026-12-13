@@ -29,3 +29,6 @@ genus.log*
 xcelium.d/
 INCA_libs/
 *.shm/
+
+# Xcelium compiled build folders (recreated on every simulation)
+xcelium.d/
