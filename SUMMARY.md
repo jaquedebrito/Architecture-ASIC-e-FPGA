@@ -284,7 +284,7 @@ Este é um repositório educacional. Contribuições são bem-vindas:
 
 ## ⚖️ Licença
 
-Uso educacional. Código disponível para estudo e aprendizado.
+Meu próprio trabalho está sob a licença [MIT](LICENSE). As bibliotecas de células (gscl45nm, sky130) e as bases de dados das ferramentas Cadence não estão incluídas e pertencem aos seus autores.
 
 ---
 

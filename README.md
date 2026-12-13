@@ -2,7 +2,7 @@
 ### *Arquitetura ASIC e FPGA - Repositório Educacional*
 
 [![SystemVerilog](https://img.shields.io/badge/SystemVerilog-Hardware-blue.svg)](https://www.systemverilog.io/)
-[![License](https://img.shields.io/badge/License-Educational-green.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **English** | [Português](#português)
 
@@ -210,7 +210,13 @@ This repository was created as part of an educational course on ASIC and FPGA de
 
 ## 📝 License
 
-This is an educational repository. Feel free to use for learning purposes.
+My own work in this repository (code, testbenches, scripts, reports and documentation) is licensed under the [MIT License](LICENSE).
+
+**Third-party materials are not included** and belong to their authors:
+- Standard cell libraries: `gscl45nm.lib` / `gscl45nm.v` (45 nm Generic Standard Cell Library) and `sky130_ff_1.98_0_nldm.lib` / `sky130_scl_9T.v` (SkyWater 130 nm). The synthesis scripts (`ULA.tcl`) expect them in the output folders; get them from their distributions.
+- Cadence tool databases (`xcelium.d/`, `waves.shm/`, `*.diag`), which are recreated by the tools.
+
+*Meu próprio trabalho neste repositório está sob a licença MIT. Materiais de terceiros (listados acima) não estão incluídos e pertencem aos seus autores.*
 
 ---
 

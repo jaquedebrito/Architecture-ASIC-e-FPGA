@@ -29,3 +29,11 @@ genus.log*
 xcelium.d/
 INCA_libs/
 *.shm/
+
+# Third-party materials (not included in this repository)
+gscl45nm.lib
+gscl45nm.v
+sky130_ff_1.98_0_nldm.lib
+sky130_scl_9T.v
+waves.shm/
+*.diag
